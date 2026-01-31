@@ -1,0 +1,19 @@
+docker images
+docker rmi image name
+docker bulid -t image name : version
+docker ps 
+docker ps -a
+docker exec -itb imagename /bin/bash
+docker run image name
+docker run -dimage name 
+docker run -- c name i name 
+port binding in container docker run -phostport : containerport image name
+docker run -p hostport : containerport image name
+docker  rm c  name
+stop docker stop C	NAME 
+start docker start c name
+env docker run -e varname=var valve c name
+env docker run -e varname=varval C name
+log docker log C name 
+opening shell inside running container docker exec -itd container name /bi/bash
+
